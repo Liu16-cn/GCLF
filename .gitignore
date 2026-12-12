@@ -1,0 +1,23 @@
+# data & models (downloaded separately)
+dataset/
+pt/
+bert-base-uncased/
+bert-base-chinese/
+
+# logs & intermediate results
+log/
+result/normal/
+result/p0/probes_selftest/
+result/p0/stats_*.md
+
+# python / editor caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# one-off scratch scripts
+tools/_*.py
+scripts/_*.py
+scripts/p0_*.sh
